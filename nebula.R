@@ -7,8 +7,10 @@
 # Contract: README.md.
 # ponytail: NEBULA is on CRAN, not on conda; installed at a fixed version on first use. A conda
 # package or an image removes the network access at run time.
+# Under flock: a plan starts several fits at once, and they share the env's library.
 if (!requireNamespace("nebula", quietly = TRUE))
-    remotes::install_version("nebula", "1.5.9", upgrade = "never", repos = "https://cloud.r-project.org")
+    system2("flock", c(file.path(.libPaths()[1], ".omni-install.lock"), file.path(R.home("bin"), "Rscript"), "-e", shQuote(
+        'if (!requireNamespace("nebula", quietly = TRUE)) remotes::install_version("nebula", "1.5.9", upgrade = "never", repos = "https://cloud.r-project.org")')))
 
 suppressPackageStartupMessages({library(Matrix); library(rhdf5)})
 
