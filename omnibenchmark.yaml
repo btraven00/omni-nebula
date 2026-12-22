@@ -1,0 +1,3 @@
+entrypoints:
+  default: nebula.R
+  nebula: nebula.R

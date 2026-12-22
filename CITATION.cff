@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this module, please cite it and the method it wraps (README.md)."
+type: software
+title: "omni-nebula: NEBULA for the sc-brrr differential expression track"
+abstract: "Omnibenchmark module: cell-level negative binomial mixed model (NEBULA) with the donor as random effect; the CPU reference of the mixed-model family."
+authors:
+  - given-names: Ben
+    family-names: Carrillo
+    alias: btraven
+    orcid: "https://orcid.org/0009-0003-5704-4151"
+version: "0.1.0"
+license: MIT
+url: "https://github.com/btraven00/omni-nebula"
+repository-code: "https://github.com/btraven00/omni-nebula"
